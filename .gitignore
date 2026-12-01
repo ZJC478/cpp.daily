@@ -1,9 +1,17 @@
-# Visual Studio build output
-Debug/
-Release/
+# Visual Studio cache / user-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
 x64/
 x86/
-.vs/
+[Bb]in/
+[Oo]bj/
 ipch/
 *.obj
 *.pdb
@@ -13,12 +21,5 @@ ipch/
 *.idb
 *.tlog
 *.log
-*.user
-*.suo
 *.VC.db
 *.VC.opendb
-*.aps
-*.ncb
-*.sdf
-*.opensdf
-*.cache
