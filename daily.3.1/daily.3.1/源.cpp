@@ -1,8 +1,6 @@
 #include<iostream>
 int main()
 {
-	std::cout << "hello";
-	std::cout << ",";
-	std::cout << "world";
+	std::cout << "hello,world";
 	return 0;
 }
