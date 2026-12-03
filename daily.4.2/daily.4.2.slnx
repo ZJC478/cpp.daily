@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="daily.4.2/daily.4.2.vcxproj" />
+  <Project Path="daily.4.2/daily.4.2.vcxproj" Id="937f9e27-b7ff-4b76-98f3-7e84dbadcf23" />
 </Solution>
