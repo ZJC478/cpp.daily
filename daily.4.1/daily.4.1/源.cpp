@@ -1,12 +1,12 @@
 #include<iostream>
 int main()
 {
-	int sum = 0, va = 50;
-	while (va <= 100)
+	int sum = 0, va = 10;
+	while (va>=0)
 	{
 		sum += va;
-		va++;
+		va--;
 	}
-	std::cout << "The sum of 50 to 100 is :" << sum << std::endl;
+	std::cout << "The sum of 10to 0 is :" << sum << std::endl;
 	return 0;
 }
