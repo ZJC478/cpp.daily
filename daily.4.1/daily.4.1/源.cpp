@@ -1,12 +1,11 @@
 #include<iostream>
 int main()
 {
-	int sum = 0, va = 10;
-	while (va>=0)
+	int sum, va1;
+	for (va1 =10;va1 >=0;va1--)
 	{
-		sum += va;
-		va--;
+		sum = va1;
+		std::cout <<" "<<sum;
 	}
-	std::cout << "The sum of 10to 0 is :" << sum << std::endl;
 	return 0;
 }
